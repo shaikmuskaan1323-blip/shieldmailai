@@ -16,7 +16,7 @@ from urllib.parse import urlparse
 # Import Machine Learning Engine
 from ml_engine import FEATURE_DESCRIPTIONS, engine
 
-PORT = 8080
+PORT = int(os.environ.get("PORT", 8080))
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 HISTORY_FILE = os.path.join(BASE_DIR, "history.json")
 LOGIN_EMAILS_FILE = os.path.join(BASE_DIR, "login_emails.json")
